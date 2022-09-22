@@ -1,3 +1,17 @@
+## Node requirements
+
+* x86-64
+* arm64
+
+## OS requirements
+
+* make
+* git
+* python3
+* ansible
+* `libseccomp` >= 2.4
+
+## Kubernetes and OS requirements
 | OS | v1.14 | v1.15 | v1.16 | v1.17 | v1.18  | v1.19 | v1.20 | v1.21 | v1.22 | v1.23 | v1.24 | v1.25 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | CentOS 7.*  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
