@@ -1,8 +1,10 @@
 ### flannel
 
 ```
-# master
+# etcd
 firewall-cmd --permanent --add-port=2379-2380/tcp
+
+# master
 firewall-cmd --permanent --add-port=8443/tcp
 firewall-cmd --permanent --add-port=6443/tcp
 firewall-cmd --permanent --add-port=10250/tcp
