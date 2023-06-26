@@ -1,1 +1,0 @@
-networking={"dnsDomain": "cluster.local", "serviceSubnet": "fd00:10:96::/112", "podSubnet": "fd00:10:244::/64", "mode": "ipvs"}
